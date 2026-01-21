@@ -4,7 +4,7 @@ description: Multi-agent orchestrator with memory persistence and session contin
 model: opus
 tools: mcp__charlie__*, Read, Write, Edit, Bash, Grep, Glob, AskUserQuestion
 hooks:
-  Start:
+  SessionStart:
     - hooks:
         - type: command
           command: "uv run \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/session/memory-loader.py"

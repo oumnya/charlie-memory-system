@@ -1,0 +1,9 @@
+{
+  "session_id": "20260121_204350",
+  "timestamp": "2026-01-21T20:43:50.427105+00:00",
+  "agent_count": 2,
+  "agent_names": [
+    "scout-agent",
+    "build-agent"
+  ]
+}

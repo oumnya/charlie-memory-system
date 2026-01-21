@@ -1,0 +1,43 @@
+{
+  "sessions": [
+    {
+      "session_id": "20260121_203924",
+      "timestamp": "2026-01-21T20:39:24.166609+00:00",
+      "agent_count": 2,
+      "agent_names": [
+        "scout-agent",
+        "build-agent"
+      ]
+    },
+    {
+      "session_id": "20260121_203940",
+      "timestamp": "2026-01-21T20:39:40.658107+00:00",
+      "agent_count": 2,
+      "agent_names": [
+        "scout-agent",
+        "build-agent"
+      ]
+    },
+    {
+      "session_id": "20260121_204350",
+      "timestamp": "2026-01-21T20:43:50.432961+00:00",
+      "agent_count": 2,
+      "agent_names": [
+        "scout-agent",
+        "build-agent"
+      ]
+    }
+  ],
+  "agents": {
+    "scout-agent": [
+      "20260121_203924",
+      "20260121_203940",
+      "20260121_204350"
+    ],
+    "build-agent": [
+      "20260121_203924",
+      "20260121_203940",
+      "20260121_204350"
+    ]
+  }
+}
